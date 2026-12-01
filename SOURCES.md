@@ -19,24 +19,24 @@ A scheduled check runs on the 1st of every month. It works through this list and
 
 | Screen | What the app holds | Source | Version in app | Last checked |
 |---|---|---|---|---|
-| NEWS2 | Scoring bands, aggregate score, risk bands, clinical response | Royal College of Physicians — [NEWS2](https://www.rcp.ac.uk/resources/national-early-warning-score-news-2/) | December 2017 | 28 Oct 2026 |
+| NEWS2 | Scoring bands, aggregate score, risk bands, clinical response | Royal College of Physicians — [NEWS2](https://www.rcp.ac.uk/resources/national-early-warning-score-news-2/) | December 2017 | 1 Dec 2026 |
 | Overdose | Arithmetic only. No toxic thresholds are stored — the user enters them from TOXBASE | — | — | — |
-| Guidance | 15 cards: "At hospital / Convey if / Alternative" summaries, each linking to the live source (list below) | NICE, JBDS, BSPED | As linked | — |
-| Imaging | CT head and cervical spine decision tools | NICE [NG232](https://www.nice.org.uk/guidance/ng232/resources) imaging algorithms | 2023 | — |
+| Guidance | 15 cards: "At hospital / Convey if / Alternative" summaries, each linking to the live source (list below) | NICE, JBDS, BSPED | As linked | 1 Dec 2026 |
+| Imaging | CT head and cervical spine decision tools | NICE [NG232](https://www.nice.org.uk/guidance/ng232/resources) imaging algorithms | 2023 | 1 Dec 2026 |
 | Bloods | Typical UK adult reference ranges; NT-proBNP cut-offs | General UK laboratory ranges; NICE NG106 for NT-proBNP | — | — |
 | Under 2s | Developmental milestones | General developmental norms | — | — |
-| Under 2s | Routine immunisation schedule, 8 weeks to 3 years 4 months | UKHSA — [The complete routine immunisation schedule](https://www.gov.uk/government/publications/the-complete-routine-immunisation-schedule) | From 1 September 2026 | 28 Oct 2026 |
-| Maps | Hospital map links (list below) | Trust websites | — | — |
-| ECG | STEMI thresholds (Normal ranges card) | Fourth Universal Definition of Myocardial Infarction | 2018 | 28 Oct 2026 — see open items |
-| ECG | "What to do" pointers — arrhythmias, heart block, pacing, defibrillation with implanted devices | Resuscitation Council UK — [Adult ALS guidelines](https://www.resus.org.uk/library/2025-resuscitation-guidelines/adult-advanced-life-support-guidelines) and its tachyarrhythmia and bradyarrhythmia algorithms | 2025 guidelines; tachyarrhythmia algorithm V3, March 2026 | 28 Oct 2026 |
-| ECG | "What to do" pointers — hyperkalaemia | Resuscitation Council UK — [Special circumstances](https://www.resus.org.uk/library/2025-resuscitation-guidelines/special-circumstances-guidelines) | 2025 | 28 Oct 2026 |
-| ECG | "What to do" pointers — STEMI, NSTEMI and chest pain | NICE [NG185](https://www.nice.org.uk/guidance/NG185/chapter/Recommendations) (acute coronary syndromes) and [CG95](https://www.nice.org.uk/guidance/CG95/chapter/1-Guidance) (chest pain) | As published | 28 Oct 2026 |
-| ECG | "What to do" pointers — bundle branch block, paced rhythm, posterior MI, left main pattern | [ESC guidelines for acute coronary syndromes](https://academic.oup.com/eurheartj/article/44/38/3720/7243210) | 2023 | 28 Oct 2026 |
-| ECG | "What to do" pointers — AF and flutter | NICE [NG196](https://www.nice.org.uk/guidance/ng196) | Last updated June 2021 | 28 Oct 2026 |
-| ECG | "What to do" pointers — pericarditis | [RCEM Learning — pericarditis](https://www.rcemlearning.co.uk/reference/pericarditis/) | — | 28 Oct 2026 |
-| Abdominal | The nine regions, what lies in each, and pain that can come from outside the abdomen | Standard anatomy | — | 8 Nov 2026 |
-| Abdominal | How to do the examination tests (Murphy's, McBurney's, Rovsing's, psoas, obturator, percussion and rebound, cough, heel drop, guarding, renal angle, Kehr's, Cullen's and Grey Turner's, Carnett's, aorta, hernia, testes, bladder) | Standard clinical examination technique. Murphy's sign in older people: [Murphy's sign, acute cholecystitis and elderly people](https://pubmed.ncbi.nlm.nih.gov/8632396/) | — | 8 Nov 2026 |
-| Abdominal | Causes for each region, and the "Don't miss" list | Ectopic pregnancy: NICE [NG126](https://www.nice.org.uk/guidance/ng126/chapter/symptoms-and-signs-of-ectopic-pregnancy-and-initial-assessment). Ruptured AAA: NICE NG156. Testicular torsion: NCEPOD [Twist and Shout](https://www.hqip.org.uk/report/ncepod-twist-and-shout/). Pre-eclampsia: NICE NG133. DKA: JBDS. Urine dipsticks in people aged 65 and over: UKHSA UTI diagnostic tools | As published | 8 Nov 2026 |
+| Under 2s | Routine immunisation schedule, 8 weeks to 3 years 4 months | UKHSA — [The complete routine immunisation schedule](https://www.gov.uk/government/publications/the-complete-routine-immunisation-schedule) | From 1 September 2026 | 1 Dec 2026 |
+| Maps | Hospital map links (list below) | Trust websites | — | 1 Dec 2026 |
+| ECG | STEMI thresholds (Normal ranges card) | [Fifth Universal Definition of Myocardial Infarction](https://www.ahajournals.org/doi/10.1161/CIR.0000000000001477) (ESC/ACC/AHA/WHF), section 13 and table 5. Posterior (V7–V9) and right-sided (V3R–V4R) figures from the Fourth (2018) | 2026 (Fourth, 2018, for posterior and right-sided values) | 1 Dec 2026 |
+| ECG | "What to do" pointers — arrhythmias, heart block, pacing, defibrillation with implanted devices | Resuscitation Council UK — [Adult ALS guidelines](https://www.resus.org.uk/library/2025-resuscitation-guidelines/adult-advanced-life-support-guidelines) and its tachyarrhythmia and bradyarrhythmia algorithms | 2025 guidelines; tachyarrhythmia algorithm V3, March 2026 | 1 Dec 2026 |
+| ECG | "What to do" pointers — hyperkalaemia | Resuscitation Council UK — [Special circumstances](https://www.resus.org.uk/library/2025-resuscitation-guidelines/special-circumstances-guidelines) | 2025 | 1 Dec 2026 |
+| ECG | "What to do" pointers — STEMI, NSTEMI and chest pain | NICE [NG185](https://www.nice.org.uk/guidance/NG185/chapter/Recommendations) (acute coronary syndromes) and [CG95](https://www.nice.org.uk/guidance/CG95/chapter/1-Guidance) (chest pain) | As published | 1 Dec 2026 |
+| ECG | "What to do" pointers — bundle branch block, paced rhythm, posterior MI, left main pattern | [ESC guidelines for acute coronary syndromes](https://academic.oup.com/eurheartj/article/44/38/3720/7243210) | 2023 | 1 Dec 2026 |
+| ECG | "What to do" pointers — AF and flutter | NICE [NG196](https://www.nice.org.uk/guidance/ng196) | Last updated June 2021 | 1 Dec 2026 |
+| ECG | "What to do" pointers — pericarditis | [RCEM Learning — pericarditis](https://www.rcemlearning.co.uk/reference/pericarditis/) | — | 1 Dec 2026 |
+| Abdominal | The nine regions, what lies in each, and pain that can come from outside the abdomen | Standard anatomy | — | 1 Dec 2026 |
+| Abdominal | How to do the examination tests (Murphy's, McBurney's, Rovsing's, psoas, obturator, percussion and rebound, cough, heel drop, guarding, renal angle, Kehr's, Cullen's and Grey Turner's, Carnett's, aorta, hernia, testes, bladder) | Standard clinical examination technique. Murphy's sign in older people: [Murphy's sign, acute cholecystitis and elderly people](https://pubmed.ncbi.nlm.nih.gov/8632396/) | — | 1 Dec 2026 |
+| Abdominal | Causes for each region, and the "Don't miss" list | Ectopic pregnancy: NICE [NG126](https://www.nice.org.uk/guidance/ng126/chapter/symptoms-and-signs-of-ectopic-pregnancy-and-initial-assessment). Ruptured AAA: NICE NG156. Testicular torsion: NCEPOD [Twist and Shout](https://www.hqip.org.uk/report/ncepod-twist-and-shout/). Pre-eclampsia: NICE NG133. DKA: JBDS. Urine dipsticks in people aged 65 and over: UKHSA UTI diagnostic tools | As published | 1 Dec 2026 |
 
 ## Guidance cards
 
@@ -75,4 +75,6 @@ Look for: links that no longer open, and newer versions of the same map on the s
 
 ## Open items
 
-- **Fifth Universal Definition of Myocardial Infarction (ESC/ACC/AHA/WHF, August 2026).** It replaces the Fourth (2018). Its headline changes are to how MI is classified (primary, secondary and procedure-related instead of types 1–5) and sex-specific troponin limits. Its list of new concepts does not mention the ECG, and published commentary describes the STEMI thresholds as unchanged — but on 28 Oct 2026 the ECG section (section 13, table 5, figure 9) could not be opened online. Check that section. If the thresholds match, change the ECG note to cite the Fifth definition. Also report whether its "electrocardiographic features of acute coronary occlusion" would make useful new ECG examples.
+- **Fifth Universal Definition of Myocardial Infarction — closed 1 Dec 2026.** Section 13 / table 5 checked: the J-point ST elevation thresholds (V2–V3 by sex and age, 1 mm in other leads) and the use of Sgarbossa criteria for LBBB or pacing match the app. The Fifth gives no figures for V7–V9 or V3R–V6R, so those stay attributed to the Fourth. Its list of acute coronary occlusion patterns (de Winter, Wellens, hyperacute T waves, Aslanger, "South African flag" sign) was reported to Paul as possible new ECG examples — not added.
+- **Sepsis (NICE NG253, NG254, NG255).** Updates in progress: procalcitonin (16 and over), paediatric early warning score (under 16), maternity early warning score (pregnancy). Check whether the cards need changing when they publish.
+- **Ectopic pregnancy (NICE NG126).** Update in progress. Recheck the "Don't miss" wording when it publishes.
